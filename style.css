@@ -1,0 +1,153 @@
+*
+{padding: 0px;
+margin: 0px;}
+body
+{background-image: url(css\ project\ 2\ img\ 1.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;}
+img
+{border-radius: 5px;}
+.main
+{display: flex;
+justify-content: center;
+align-content: center;}
+.container
+{border: 2px solid black;
+width: 250px;
+height: 475px;
+margin: 30px;
+border-radius: 7px;}
+.day
+{margin-left: 70px;
+margin-top: 30px;
+color: red;}
+.head
+{margin-left: 70px;}
+.lorem
+{margin-left: 30px;
+margin-right: 20px;}
+.content
+{display: flex;
+border: 1px solid black;
+height: 70px;
+background-color: brown;
+border-bottom: none;
+border-radius: 3px;}
+.sup
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+}
+.view
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;}
+.comment
+{width: 80px;
+border: 1px solid black;
+border-right: 2px;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+font-size: 16px;}
+.contain2
+{border: 2px solid black;
+width: 250px;
+height: 475px;
+margin: 30px;
+border-radius: 7px;}
+.week
+{margin-left: 70px;
+margin-top: 30px;
+color: red;}
+.header
+{margin-left: 70px;}
+.lorem2
+{margin-left: 30px;
+margin-right: 20px;}
+.call
+{display: flex;
+border: 1px solid black;
+height: 70px;
+background-color: brown;
+border-bottom: none;
+border-radius: 3px;}
+.pus
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+}
+.weiv
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;}
+.coco
+{width: 80px;
+border: 1px solid black;
+border-right: 2px;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+font-size: 16px;}
+.come
+{border: 2px solid black;
+width: 250px;
+height: 475px;
+margin: 30px;
+border-radius: 7px;}
+.year
+{margin-left: 70px;
+margin-top: 30px;
+color: red;}
+.hammer
+{margin-left: 70px;}
+.lorem3
+{margin-left: 30px;
+margin-right: 20px;}
+.came
+{display: flex;
+border: 1px solid black;
+height: 70px;
+background-color: brown;
+border-bottom: none;
+border-radius: 3px;}
+.read
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+}
+.wow
+{width: 80px;
+border: 1px solid black;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;}
+.melo
+{width: 80px;
+border: 1px solid black;
+border-right: 2px;
+border-bottom: none;
+justify-content: center;
+align-content: center;
+color: white;
+font-size: 16px;}
